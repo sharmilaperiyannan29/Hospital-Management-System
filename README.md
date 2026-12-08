@@ -146,3 +146,35 @@ Thus the project to develop Hospital Management system was developed using Star 
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
